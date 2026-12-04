@@ -53,6 +53,23 @@ The machinery the houses run on — agent fleet homes, security, and the corpora
 
 [Omega](https://omega.agifuturefoundation.org) · [CMMC](https://cmmc.agifuturefoundation.org) · [Tactile](https://tactile.agifuturefoundation.org) · [Sentinel](https://sentinel.agifuturefoundation.org) · [Insidr — the agentic corporate manager](https://insidr.agifuturefoundation.org) · [Fiduciary Shield](https://shield.agifuturefoundation.org) · [TrueForge](https://trueforge.agifuturefoundation.org)
 
+## 🎙️ Voice — the ElevenLabs track · building
+
+The network speaks. On ElevenLabs Conversational AI we have built and tested eight voice guides — one for each house — all in the same host voice (Sarah). They are built and test-clean; none is published yet — each goes live on its own site by a separate decision.
+
+- **Foundation Guide** — answers questions about the AGI Future Foundation on its site
+- **Fellowship Guide** — the Fellowship's guide: the church, its resources, and Ask Humanity
+- **Ask Humanity Interviewer** — conducts the twenty-question Alignment Interview by voice, consent first, always
+- **Network Guide** — walks visitors through AGI Corp, the projects, and the public data graphs
+- **BuilderSpace Guide** — the tour, upcoming sessions, and how to get a crew involved
+- **SmartCiti Guide** — the Educator Companion, the course library, and open licensing
+- **Worlds Guide** — a guide inside the training worlds
+- **Perilux Guide** — the guide for the Perilux project
+
+**Ask Humanity's voice:** the interview host's full recording set — welcome, consent, the twenty questions, and the closing — is produced in Sarah's voice in six languages: English, Spanish, French, Portuguese, German, and Hindi. The English set is already on the interview page; the other five sets are produced and swap in 1:1 by filename. The interview page is built and in final preparation; its planned home is [ask.fellowship.chat](https://ask.fellowship.chat).
+
+**Account:** AGI Future Foundation holds an ElevenLabs Creator plan (current period Dec 4, 2026 – Jan 4, 2027). Voice is a Foundation programme; questions to x@agifuturefoundation.org.
+
 ## 📌 Category index — every repo has a home
 
 | Category | Board | Canonical faces |
